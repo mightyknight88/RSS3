@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+        <title>Hospital Santa de la Cruz</title>
+        
+        <link>https://medlineplus.gov/spanish/</link>
+        
+        <description>
+            El Hospital Santa de la Cruz es una institución médica privada dedicada a brindar atención integral, humanizada y de alta calidad.
+            Nuestro equipo multidisciplinario ofrece servicios en medicina general, especialidades, urgencias y laboratorio clínico, con tecnología 
+            avanzada y compromiso con el bienestar del paciente. En este canal RSS publicamos las últimas noticias, campañas de salud, jornadas médicas y avisos 
+            importantes para nuestra comunidad hospitalaria y el público en general.
+        </description>
+        
+        <author>D. Antonio Posada Giménez</author>
+        <pubDate>13/11/2025</pubDate>
+        <copyright>© 2025 Hospital Santa de la Cruz</copyright>
+    </channel>
+</rss>
